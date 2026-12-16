@@ -1,15 +1,12 @@
 #include <stdio.h>
 
 int main(){
-    int c;
-    long nc;
+    double nc;
 
-    nc = 0;
+    for(nc=0;getchar() != EOF; ++nc)
+    ;
 
-    while((c =getchar()) != EOF){
-        ++nc;
-        printf("%1d \n",nc);
-    }
+    printf("%.0f\n",nc);
 
     return 0;
 }

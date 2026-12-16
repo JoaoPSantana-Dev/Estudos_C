@@ -18,7 +18,7 @@ int main(){
 int main(){
     int c;
 
-    while((c =getchar()) != EOF){
+    while((c = getchar()) != EOF){
         putchar(c);
     }
 }
