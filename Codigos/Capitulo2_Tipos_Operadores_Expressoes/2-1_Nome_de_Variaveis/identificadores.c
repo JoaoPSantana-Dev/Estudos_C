@@ -17,7 +17,7 @@ int main(){
     char nomeProduto[MAXLINHA];
     short int quantidadeEstoque;
     float precoUnitario;
-    char codigoProduto[5+1];
+    char codigoProduto[TAMANHOCODIGODEPRODUTO+1];
 
     printf("\nDigite o nome do produto: ");
     fgets(nomeProduto, MAXLINHA, stdin);
