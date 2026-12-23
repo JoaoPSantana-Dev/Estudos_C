@@ -6,7 +6,7 @@ divisão com números reais
 
 #include <stdio.h>
 #include <string.h>
-#include <stdbool.h>
+
 
 #define MAXIMOCARACTERES 100
 
