@@ -1,18 +1,22 @@
 //Funcao para obter os bits de um char
 
 #include <stdio.h>
+#include <stdint.h>
 
-unsigned getBits(unsigned x, int p, int n);
+uint8_t getBits(uint8_t x, int p, int n);
 
 int main(){
-    unsigned int x = 256;
-    unsigned resultado = getBits(x);
+    uint8_t x = 0b01010000;
+    
+    uint8_t resultado = getBits(x,6,3);
 
-    printf("Resultado: %u",resultado);
+    printf("Resultado: %d",resultado);
+
+
     return 0;
 }
 
 
-unsigned getBits(unsigned x, int p, int n){
-    return (x >> (p + 1 - n) & ~(~0 << n));
+uint8_t getBits(uint8_t x, int p, int n){
+    return (x >> (p +1- n) & ~(~0 << n));
 }
