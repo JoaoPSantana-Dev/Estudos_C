@@ -8,14 +8,14 @@ a direita tem o index 0 e o mais a esquerda tem o index 7;
 #include <stdio.h>
 #include <stdint.h>
 
-void inverterBits(uint8_t *numero, int posicao, int numeroBits);
+void inverter_bits(uint8_t *numero, int posicao, int numeroBits);
 
 int main(){
     uint8_t numero = 0b01010010;
     
     printf("\nO numero original era: %d",numero);
 
-    inverterBits(&numero,5,2);
+    inverter_bits(&numero,5,2);
     
     printf("\nO novo numero e: %d",numero);
 
@@ -23,7 +23,7 @@ int main(){
 }
 
 
-void inverterBits(uint8_t *numero, int posicao, int numeroBits){
+void inverter_bits(uint8_t *numero, int posicao, int numeroBits){
     uint8_t mascara;
 
     //Criando uma mascara para os bits escolhidos
@@ -34,5 +34,4 @@ void inverterBits(uint8_t *numero, int posicao, int numeroBits){
 
     //Fazendo XOR para inverter os bits
     *numero ^= mascara; 
-
 }
