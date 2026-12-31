@@ -28,11 +28,11 @@ bool verificar_status_bit(uint8_t numero, int indexBit){
     uint8_t mascara = (1<<indexBit);
 
     if(numero & (mascara)){
-        printf("O pino esta ligado");
+        printf("O bit %d esta ligado",indexBit);
         return true;
     }
 
-    printf("O pino esta desligado");
+    printf("O bit %d esta desligado",indexBit);
     return false;
 }
 
